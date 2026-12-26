@@ -1,0 +1,4 @@
+# Only needed if you rebuild the embedded font subset with scripts/subset_font.py.
+# scripts/build.py itself uses only the Python standard library.
+fonttools[woff]>=4.50
+brotli>=1.1
